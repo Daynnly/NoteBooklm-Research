@@ -1,0 +1,9 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(notebooklm-mcp --version)",
+      "Bash(nlm --version)",
+      "Bash(nlm login:*)"
+    ]
+  }
+}
